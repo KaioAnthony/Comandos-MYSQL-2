@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<style>
+
+body{
+    background-image: url(./img/Imagem-de-fundo.png);
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+img{
+    border-radius: 3px;
+    border-color: rgb(154, 248, 196);
+    border-style: solid;
+    border-width: 10px;
+}
+#img-01{
+    width: 100px;
+    background-color: white;
+    border-radius: 3px;
+    border-width: 5px;
+}
+
+</style>
+
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comandos Mysql</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    
+    <nav>
+        <a href="#Ajustes-Iniciais">Ajustes Iniciais</a>
+        <br>
+        <br>
+        <a href="#Comandos-DDL">Comados DDL</a>
+        <br>
+        <br>
+        <a href="#Comandos-DML">Comandos DML</a>
+        <br>
+        <br>
+        <a href="#Filtro">Cláusulas de Filtro</a>
+        <br>
+        <br>
+        <a href="#Consultas">Consultas e Relacionamentos</a>
+    </nav>
+
+    <div class="container">
+        <header>
+            <h1>Guias de comando Mysql</h1>
+        </header>
+    
+    <br id="Ajustes-Iniciais">
+
+        <section>
+            <h2>Ajustes Iniciais</h2>
+        </section>
+    
+        
+
+<br>
+<br>
+<br>
+
+
+        <article>
+            <ol>
+                <li><h3>Para fazer os ajustes iniciais, primeiro tem que ligar o MYSQL do XAMPP:</h3></li>
+                <br>
+                <div style="text-align: center;"><img src="./img/explicação-imagem-1.png" alt=""></div>
+                <br>
+                <br>
+                <li><h3>Se não houver algum erro, clique na opção shell para começar a usar os comandos</h3></li>
+                <br>
+                <div style="text-align: center;"><img src="./img/explicação-imagem-2.png" alt=""></div>
+                <br>
+                <br>
+                <li><h3>Depois de clicar na opção "Shell", vai aparecer um prompt de comando. Depois é so colocar o comando: <br><br>
+                    <div class="caixa"><code>mysql -u root</code></div>
+                    <br>
+                    Depois deve aparecer uma mensagem no prompt de comando como essa:</h3>
+                </li>
+                    <br>
+                    <div style="text-align: center;"><img src="./img/explicação-imagem-3.png" alt=""></div>
+            </ol>
+        </article>
+    <br>
+    <br id="Comandos-DDL">
+    <br>
+        <section >
+            <h2 >Comandos DDL</h2>
+        </section>
+    <br>
+    <br>
+    <br>
+
+        <article>
+            <ol>
+                <br>
+                <br>
+                    <h3>
+                        DDL (Data Definition Language) é uma parte do SQL responsável por definir e gerenciar a estrutura dos objetos em um banco de dados, 
+                        como tabelas, índices e esquemas. Utilizando comandos como CREATE, ALTER e DROP, o DDL possibilita a criação, alteração e exclusão desses
+                        objetos. Seu foco está na organização e integridade da estrutura do banco, sendo fundamental para sua arquitetura. Diferentemente da DML,
+                        que manipula os dados, o DDL atua exclusivamente na definição da estrutura, sem lidar com o conteúdo armazenado.
+                    </h3>
+                <br>
+                    <h4>Importante: Sempre quando for executar um comando MYSQL, coloque " ; " no final.</h4>
+                <br>
+                <br>
+                <br>
+                <br>
+                    <li><h3>CREATE DATABASE ESCOLA_SQL;</h3></li>
+                <br>
+                    <h3>Cria um banco de dados chamado escola_sql</h3>
+                <br>
+                    <h4>OBS: 'escola_sql' com aspas simples é inválido — nomes de banco não devem ser entre aspas.</h4>
+                <br>
+                <hr>
+                <br>
+                    <li><h3>SHOW DATABASES;</h3></li>
+                <br>
+                    <h3>Lista todos os bancos de dados disponíveis no servidor.</h3>
+                <br>
+                <hr>
+                <br>
+                    <li><h3>USE ESCOLA_SQL;</h3></li>
+                <br>
+                    <h3>Seleciona o banco de dados escola_sql para trabalhar com ele.</h3>
+                <br>
+                <hr>
+                <br>
+                    <li><h3>CREATE TABLE ESTADO (...);</h3></li>
+                <br>
+                    <h3>Cria a tabela estado com:
+                        <ul>
+                            <br>
+                            <li>id: inteiro, chave primária, auto incremento.</li>
+                            <li>uf: sigla do estado (ex: SP, RJ).</li>
+                        </ul>
+                    </h3>
+                <br>
+                <br>
+                <hr>
+                <br>
+                    <li><h3>ALTER TABLE (...);</h3></li>
+                <br>
+                    <h3>Modifica um objeto existente no banco, pode adicionar, remover ou alterar informações da tabela.</h3>
+                <br>
+                <hr>
+                <br>
+                    <li><h3>DROP (...);</h3></li>
+                <br>
+                    <h3>Remove completamente um objeto dentro do banco, incluindo sua estrutura e dados.</h3>
+                <br>
+                    <h4><strong> OBS: </strong> Não há como desfazer sem backup — o objeto é eliminado permanentemente. </h4>
+                <br>
+                <hr>
+                <br>
+                    <li><h3>DESCRIBE (...);</h3></li>
+                <br>
+                    <h3>Mostra a estrutura da tabela, detalhando suas colunas, tipos de dados.</h3>
+                <br>
+                <hr>
+                <br>
+            </ol>   
+        </article>
+
+    <br>
+    <br id="Comandos-DML">
+    <br>
+        <section >
+            <h2>Comandos DML</h2>
+        </section>
+    <br>
+    <br>
+    <br>
+
+        <article>
+            <ol>
+                <br>
+                <br>
+                    <h3>
+                        DML (Data Manipulation Language) é um grupo de comandos SQL dedicado à manipulação dos dados presentes nas tabelas. Ao contrário do DDL, 
+                        que trata da estrutura do banco de dados, a DML concentra-se em operações como inserção, atualização, consulta e exclusão de registros.
+                    </h3>
+                <br>
+                <br>    
+                    <h3>Objetivo principal: Garantir que os dados possam ser utilizados, mantidos e organizados de maneira eficiente, segura e confiável.</h3>
+                <br>
+                <br>
+                <br>
+                <br>
+                    <li><h3>INSERT INTO;</h3></li>
+                <br>
+                    <h3>Adiciona novos registros a uma tabela, expandindo o conjunto de dados armazenados para futuras consultas e manipulações.</h3>
+                <br>
+                <hr>
+                <br>
+                    <li><h3>SELECT;</h3></li>
+                <br>
+                    <h3>Modifica os valores de campos específicos em registros já existentes na tabela, atualizando as informações conforme necessário.</h3>
+                <br>
+                <hr>
+                <br>
+                    <li><h3>DELETE from;</h3></li>
+                <br>
+                    <h3>Elimina registros específicos de uma tabela, removendo permanentemente os dados selecionados conforme os critérios estabelecidos.</h3>
+                <br>
+                <hr>
+                <br>
+            </ol>   
+        </article>
+
+
+    <br>
+    <br id="Filtro">
+    <br>
+        <section >
+            <h2>Clausulas de Filtro</h2>
+        </section>
+    <br>
+    <br>
+    <br>
+
+        <article>
+            <ol>
+                <br>
+                <br>
+                    <h3>
+                        As cláusulas de filtro em MariaDB são usadas para restringir os resultados de uma consulta, permitindo recuperar apenas os 
+                        dados que atendem a condições específicas. Elas geralmente utilizam palavras-chave como WHERE, AND, OR, NOT e LIKE. Essas cláusulas 
+                        ajudam a refinar a pesquisa e melhorar a eficiência das consultas.
+                    </h3>
+                <br>
+                <br>
+                <br>
+                <br>
+                    <li><h3>WHERE;</h3></li>
+                <br>
+                    <h3>Filtra registros em uma consulta, retornando apenas os que atendem a uma condição especificada.</h3>
+                <br>
+                <hr>
+                <br>
+                    <li><h3>AND, OR e NOT são usados para combinar ou inverter condições no comando WHERE</h3></li>
+                <br>
+                    <ul>
+                        <br>
+                        <li><h3>AND retorna resultados que atendem a todas as condições especificadas.</h3></li>
+                        <br>
+                        <li><h3>OR retorna resultados que atendem a pelo menos uma das condições.</h3></li>
+                        <br>
+                        <li><h3>NOT inverte a condição, excluindo os registros que a atendem.</h3></li>
+                        <br>
+
+                    </ul>
+                <br>
+                <hr>
+                <br>
+                    <li><h3>LIKE;</h3></li>
+                <br>
+                    <h3>
+                        O operador LIKE é usado no comando WHERE para buscar padrões em campos de texto, permitindo a utilização 
+                        de caracteres curingas como % (qualquer sequência de caracteres) e _ (um único caractere). Exemplo: LIKE 'A%' 
+                        retorna registros que começam com "A".
+                    </h3>
+                <br>
+                <hr>
+                <br>
+            </ol>   
+        </article>
+
+    <br>
+    <br id="Consultas">
+    <br>
+        <section >
+            <h2>Consultas e Relacionamentos</h2>
+        </section>
+    <br>
+    <br>
+    <br>
+
+        <article>
+            <ol>
+                <br>
+                <br>
+                    <h3>
+                        Consultas em MariaDB são usadas para recuperar dados armazenados no banco de dados, com a possibilidade de aplicar filtros, 
+                        ordenações e agrupamentos. Relacionamentos referem-se à forma como as tabelas são conectadas, geralmente por meio de chaves 
+                        primárias e estrangeiras, permitindo a combinação de dados de diferentes tabelas em uma consulta
+                    </h3>
+                <br>
+                <br>
+                <br>
+                <br>
+                    <li><h3>SELECT;</h3></li>
+                <br>
+                    <h3>Usado para recuperar dados de uma ou mais tabelas em um banco de dados, permitindo especificar quais colunas e registros retornar.</h3>
+                <br>
+                <hr>
+                <br>
+                    <li><h3>JOIN;</h3></li>
+                <br>
+                    <h3>
+                        Usado para combinar registros de duas ou mais tabelas com base em uma condição de relacionamento, geralmente através de chaves primárias e estrangeiras.
+                    </h3>
+                <br>
+                <hr>
+                <br>
+            </ol>   
+        </article>
+        
+
+        <a href="https://github.com/KaioAnthony"><img id="img-01" src="./img/GitHub_Invertocat_Logo.png" alt=""></a>
+
+        
+    </div>
+</body>
+</html>

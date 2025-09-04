@@ -1,0 +1,184 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100vh;
+    width: 100%;
+}
+
+
+li{
+    font-size: 35px;
+    font-family: 'Under3';
+    color: white;
+
+}
+
+
+/* Fontes */
+
+@font-face {
+    font-family: 'Under1';
+    src: url(../font/MonsterFriendBack.woff) format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Under2';
+    src: url(../font/MonsterFriendFore.woff) format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Under3';
+    src: url(../font/PixelOperator-Bold.ttf) format('Truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Under4';
+    src: url(../font/PixelOperatorMonoHB8.ttf) format('Truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* Deixa todos os texto no meio da pagina */
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+/* Caixa para o titulo */
+
+header{
+    width: auto;
+    height: auto;
+    background-color: black;
+    border-color: white;
+    border-style: solid;
+    border-width: 5px;
+    margin: 25px;
+    padding: 20px;
+}
+
+/* Texto para o Titulo */
+
+h1{
+    font-size: 75px;
+    font-family: 'Under1';
+    color: white;
+    text-align: center;
+}
+
+/* Caixa para Sub-Titulo */
+
+section{
+    width: 38%;
+    height: 150px;
+    background-color: black;
+    border-color: white;
+    border-style: solid;
+    border-width: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Texto para o sub-titulo */
+
+h2{
+    font-size: 45px;
+    font-family: 'Under2';
+    color: white;
+    width: 650px;
+    text-align: center;
+}
+
+/* Caixa para texto */
+
+article{
+    width: 1250px;
+    height: auto;
+    background-color: rgba(0, 0, 0, 0.75);
+    border-color: rgb(255, 247, 247, 0.75);
+    border-style: solid;
+    border-width: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    margin: 30px;
+}
+
+/* Texto */
+
+h3{
+    font-size: 35px;
+    font-family: 'Under3';
+    color: white;
+    width: 1000px;
+}
+
+/* Texto para os codigos */
+code{
+    padding: 15px;
+    font-size: 15px;
+    font-family: 'Under4';
+    color: rgb(0, 0, 0);
+}
+
+/* Caixa para os codigos */
+
+.caixa{
+    width: 300px;
+    background-color: white;
+    border-radius: 5px;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Caixa para ver os diferentes temas */
+
+nav{
+    position: fixed;
+    margin-left: auto;
+    width: 265px;
+    height: auto;
+    background-color: black;
+    border-color: orange;
+    border-style: solid;
+    padding: 15px;
+    top: 25%;
+    left: 15px;
+}
+
+/* Link para ver os diferentes temas */
+
+a{
+    color: orange;
+    font-size: 25px;
+    font-family: 'Under3';
+    position: relative;
+    left: 15px;
+    text-decoration: none;
+}
+
+a:hover{
+    color: yellow;
+}
+
+/* Mini texto */
+
+h4{
+    font-family: 'Under4';
+    font-size: 13px;
+    color: white;
+    width: 700px;
+    
+}
